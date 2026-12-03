@@ -1,0 +1,1 @@
+# ResolveMate MCP Server Package
